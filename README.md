@@ -1,4 +1,14 @@
-# 🦷 CareTrack — Clinical Retention Platform for Dental Clinics
+# CareTrack — Dental Clinic Retention Platform
+
+![Flutter](https://img.shields.io/badge/Flutter-3776AB) ![Supabase](https://img.shields.io/badge/Supabase-009688) ![Gemini](https://img.shields.io/badge/Gemini-646CFF)
+
+**Patient engagement and appointment workflows**
+
+[Application](caretrack_app/) · [Supabase](supabase/) · [Docs](docs/)
+
+---
+
+> Review privacy, consent, retention and applicable regulatory requirements before handling real patient information.
 
 [![Flutter](https://img.shields.io/badge/Flutter-3.24.x-02569B?logo=flutter&logoColor=white)](https://flutter.dev)
 [![Dart](https://img.shields.io/badge/Dart-3.x-0175C2?logo=dart&logoColor=white)](https://dart.dev)
@@ -294,3 +304,7 @@ CareTrack enforces automated testing on every push and pull request via [GitHub 
 ## 📄 License
 
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+
+---
+
+Maintained by [Jay Thakre](https://github.com/jayy1506).
